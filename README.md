@@ -30,3 +30,8 @@ Analyze Amazon order data to identify revenue leakage and improve fulfillment ef
 
 ## Author
 Shruti Puli
+
+## Interactive Tableau Dashboard
+
+🔗 Tableau Public:
+https://public.tableau.com/views/NL_Amazon_17672867375090/Dashboard7
